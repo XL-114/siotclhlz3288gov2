@@ -89,3 +89,6 @@ Result: Parcel(
   0x000000f0: 00650072 0063006e 00000065          'r.e.n.c.e...    ')
 1
 ok
+26
+Broadcasting: Intent { act=com.xl.nb201.SYNC_APP_UPDATE_TRIGGER cmp=com.xl.nb201/.feature.sync.SyncAppUpdateAlarmReceiver }
+Broadcast completed: result=0

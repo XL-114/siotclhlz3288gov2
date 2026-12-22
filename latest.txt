@@ -27,3 +27,4 @@ Broadcasting: Intent { act=com.xl.nb201.CONFIG_UPDATE cmp=com.xl.nb201/.feature.
 Broadcast completed: result=0
 14
 14
+cp: cannot stat '/storage/emulated/0/Android/data/com.gohi.go.pro.siot.device.clazz/files/cg/*': No such file or directory
